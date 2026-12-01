@@ -26,7 +26,7 @@
 
 ### 💻 Desenvolvedor Full Stack | .NET | C# | APIs REST
 
-Sou desenvolvedor de software, graduado em **Sistemas para Internet pelo Instituto Federal de São Paulo (IFSP)**.
+Desenvolvedor de software, graduado em **Sistemas para Internet pelo Instituto Federal de São Paulo (IFSP)**.
 
 Atualmente trabalho como **Desenvolvedor .NET Jr na PENSE OPEN**, atuando no desenvolvimento e manutenção de aplicações, APIs e soluções web.
 
@@ -67,14 +67,15 @@ Gosto de transformar problemas em soluções através da tecnologia, aprender no
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
   <a href="https://github.com/LennerAugusto">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LennerAugusto&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LennerAugusto&layout=compact&langs_count=8&theme=github_dark"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=LennerAugusto&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LennerAugusto&layout=compact&langs_count=8&theme=github_dark"/>
   </a>
 </div>
+
 
 ---
 
